@@ -1,0 +1,5 @@
+{
+  "name": "master-bar",
+  "owner": { "name": "master-bar" },
+  "plugins": [{ "name": "master-bar", "source": "./" }]
+}
